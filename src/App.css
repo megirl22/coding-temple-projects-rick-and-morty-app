@@ -1,7 +1,10 @@
 .App {
   text-align: center;
+  /* I wanted to change the font and color of the app to something more fun . However the font didn't work...:(*/
+  font-family: 'Comic Sans', cursive, sans-serif;
+  background-color: #2ecc71;
 }
-
+  
 .App-logo {
   height: 40vmin;
   pointer-events: none;
